@@ -11,11 +11,11 @@
       "awsRegion": "us-west-2",
       "configuration": {
         "hostedZoneDomain": "dev.goldstack.party",
-        "websiteDomain": "staticwebsite1-1797931745619.tests.dev.goldstack.party",
-        "websiteDomainRedirect": "www.staticwebsite1-1797931745619.tests.dev.goldstack.party",
+        "websiteDomain": "staticwebsite1-1797942388484.tests.dev.goldstack.party",
+        "websiteDomainRedirect": "www.staticwebsite1-1797942388484.tests.dev.goldstack.party",
         "defaultCacheDuration": 10
       },
-      "tfStateKey": "static-website-1-prod-f29c31d2f4fff14d66ca.tfstate"
+      "tfStateKey": "static-website-1-prod-7a676f6f6bf3f37a6f00.tfstate"
     }
   ]
 }
