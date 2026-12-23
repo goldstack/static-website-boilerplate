@@ -1635,12 +1635,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-static-website-aws", [\
-      ["npm:0.5.119", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-static-website-aws-npm-0.5.119-ff4ce582d5-d8fb7b2c5d.zip/node_modules/@goldstack/template-static-website-aws/",\
+      ["npm:0.5.120", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-static-website-aws-npm-0.5.120-6214f6f868-79ce7e0fd8.zip/node_modules/@goldstack/template-static-website-aws/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-static-website-aws", "npm:0.5.119"],\
+          ["@goldstack/template-static-website-aws", "npm:0.5.120"],\
           ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-config", "npm:0.4.54"],\
@@ -1650,8 +1650,8 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-template", "npm:0.4.55"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
           ["source-map-support", "npm:0.5.21"],\
           ["yargs", "npm:17.7.2"]\
         ],\
@@ -1786,8 +1786,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform", [\
-      ["npm:0.4.106", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.106-c0abc6436a-4c78bd8a6a.zip/node_modules/@goldstack/utils-terraform/",\
+      ["npm:0.4.107", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.107-fc7084fc4d-9cccd4227a.zip/node_modules/@goldstack/utils-terraform/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
@@ -1796,7 +1796,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["dotenv", "npm:17.3.1"],\
           ["json-stable-stringify", "npm:1.0.1"],\
           ["yargs", "npm:17.7.2"]\
@@ -1805,8 +1805,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform-aws", [\
-      ["npm:0.4.111", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.111-4591dae989-3b169879d5.zip/node_modules/@goldstack/utils-terraform-aws/",\
+      ["npm:0.4.112", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.112-2d33ee5728-09c251f2dc.zip/node_modules/@goldstack/utils-terraform-aws/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
@@ -1817,8 +1817,8 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"]\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -9602,7 +9602,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:packages/static-website-1", {\
         "packageLocation": "./packages/static-website-1/",\
         "packageDependencies": [\
-          ["@goldstack/template-static-website-aws", "npm:0.5.119"],\
+          ["@goldstack/template-static-website-aws", "npm:0.5.120"],\
           ["@swc/core", "virtual:eab1456da9871d174d39946165cd068a541f495e0f3e144f7a7522f518bed472544fb0e2e6489da36fcf17804b6e2087014d18fd28e4dc82f2381c590043969e#npm:1.16.30"],\
           ["@swc/jest", "virtual:eab1456da9871d174d39946165cd068a541f495e0f3e144f7a7522f518bed472544fb0e2e6489da36fcf17804b6e2087014d18fd28e4dc82f2381c590043969e#npm:0.2.39"],\
           ["@types/gulp", "npm:4.0.17"],\
